@@ -1,0 +1,811 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mathys Courtauly — Portfolio · BUT GEA</title>
+<meta name="description" content="Portfolio de Mathys Courtauly, étudiant en BUT GEA (gestion comptable, fiscale et financière) et alternant en trésorerie à la CPAM de l'Indre. Recherche un master en contrôle de gestion en alternance.">
+<meta property="og:title" content="Mathys Courtauly — Portfolio">
+<meta property="og:description" content="BUT GEA GC2F · Alternant en trésorerie à la CPAM de l'Indre · Futur contrôleur de gestion">
+<meta property="og:image" content="assets/video/poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231F7A5C'/%3E%3Ctext x='32' y='42' font-family='Arial' font-weight='700' font-size='26' fill='white' text-anchor='middle'%3EMC%3C/text%3E%3C/svg%3E">
+<style>
+@font-face{font-family:"ID";src:url(assets/fonts/InterDisplay-SemiBold.woff) format("woff");font-weight:600;font-display:swap}
+@font-face{font-family:"ID";src:url(assets/fonts/InterDisplay-Medium.woff) format("woff");font-weight:500;font-display:swap}
+@font-face{font-family:"DM";src:url(assets/fonts/DMSans.woff) format("woff");font-weight:100 1000;font-display:swap}
+@font-face{font-family:"LoraI";src:url(assets/fonts/Lora-Italic.woff) format("woff");font-style:italic;font-weight:400 700;font-display:swap}
+:root{--ink:#14202B;--ink2:#2B3742;--muted:#5E6A75;--green:#1F7A5C;--green2:#2E9A76;--mint:#6FD3AC;--tint:#E2EFE8;--paper:#F3F1EC;--card:#fff;--line:rgba(20,32,43,.1);--r:22px;--sh:0 18px 50px rgba(20,32,43,.08),0 2px 6px rgba(20,32,43,.04)}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:"DM",system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-1;background:
+ radial-gradient(900px 600px at 15% 10%,rgba(255,255,255,.8),transparent 70%),
+ repeating-linear-gradient(0deg,rgba(20,32,43,.045) 0 1px,transparent 1px 48px),
+ repeating-linear-gradient(90deg,rgba(20,32,43,.045) 0 1px,transparent 1px 48px)}
+a{color:inherit}
+img,video{max-width:100%;display:block}
+.disp{font-family:"ID","DM",sans-serif;font-weight:600;letter-spacing:-.025em;line-height:1.02}
+.serif{font-family:"LoraI",Georgia,serif;font-style:italic;font-weight:500}
+.lab{font-weight:700;font-size:13px;letter-spacing:.2em;text-transform:uppercase;color:var(--green)}
+.muted{color:var(--muted)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px}
+.chip{display:inline-flex;align-items:center;gap:9px;background:var(--tint);color:#13563F;border-radius:999px;padding:7px 15px;font-weight:600;font-size:15px;white-space:nowrap}
+.chip i{width:7px;height:7px;border-radius:50%;background:var(--green);flex:none}
+.chip.dark{background:var(--ink);color:#fff}.chip.dark i{background:var(--mint)}
+.chip.line{background:transparent;border:1.5px solid var(--line);color:var(--muted)}
+.chips{display:flex;flex-wrap:wrap;gap:9px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);box-shadow:var(--sh)}
+.btn{display:inline-flex;align-items:center;gap:10px;border-radius:999px;padding:13px 22px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:transform .2s,box-shadow .2s,background .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.pri{background:var(--green);color:#fff;box-shadow:0 10px 24px rgba(31,122,92,.28)}
+.btn.pri:hover{background:#196a4f}
+.btn.sec{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.btn.ink{background:var(--ink);color:#fff}
+.btn svg{flex:none}
+
+/* header */
+.top{position:sticky;top:0;z-index:50;background:rgba(243,241,236,.86);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:18px;height:68px}
+.brand{display:flex;align-items:center;gap:11px;text-decoration:none;font-weight:800;letter-spacing:.06em;font-size:14px;white-space:nowrap}
+.brand b{width:34px;height:34px;border-radius:10px;background:var(--green);color:#fff;display:grid;place-items:center;font-family:"ID";letter-spacing:0;font-size:14px}
+nav.main{display:flex;gap:2px;margin-left:auto}
+nav.main a{text-decoration:none;font-weight:600;font-size:14.5px;color:var(--ink2);padding:8px 11px;border-radius:999px;transition:background .2s,color .2s;white-space:nowrap}
+nav.main a:hover{background:rgba(20,32,43,.06)}
+nav.main a.on{background:var(--ink);color:#fff}
+.top .cvbtn{padding:9px 15px;font-size:14px}
+.burger{display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer}
+.burger span{display:block;width:18px;height:2px;background:var(--ink);margin:4px auto;border-radius:2px;transition:.3s}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--green);width:0;transition:width .5s cubic-bezier(.2,.8,.2,1)}
+@media (max-width:1100px){
+ nav.main{position:fixed;inset:68px 0 auto 0;flex-direction:column;background:var(--paper);padding:12px 20px 22px;border-bottom:1px solid var(--line);transform:translateY(-120%);transition:transform .35s;margin:0;gap:4px;box-shadow:0 20px 40px rgba(20,32,43,.1)}
+ nav.main.open{transform:none}
+ nav.main a{font-size:17px;padding:12px 14px}
+ .burger{display:block}
+ .top .cvbtn{display:none}
+}
+
+/* pages */
+.page{display:none;padding:56px 0 40px;min-height:calc(100vh - 68px)}
+.page.show{display:block;animation:pin .55s cubic-bezier(.2,.8,.2,1)}
+@keyframes pin{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+.rv{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.8,.2,1),transform .7s cubic-bezier(.2,.8,.2,1);transition-delay:var(--d,0s)}
+.rv.in{opacity:1;transform:none}
+.phead{max-width:820px;margin-bottom:40px}
+.phead h1{font-size:clamp(40px,6vw,74px);margin:12px 0 16px}
+.phead p{font-size:19px;color:var(--ink2)}
+h2.sec{font-family:"ID";font-weight:600;letter-spacing:-.02em;font-size:clamp(28px,3.4vw,40px);line-height:1.1;margin:70px 0 22px}
+h3{font-family:"ID";font-weight:600;letter-spacing:-.01em;font-size:23px;line-height:1.2}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+@media (max-width:860px){.grid2,.grid3{grid-template-columns:1fr}}
+.next{margin-top:70px;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:26px 30px;border-radius:var(--r);background:var(--ink);color:#fff;text-decoration:none;transition:transform .25s}
+.next:hover{transform:translateY(-3px)}
+.next small{display:block;color:var(--mint);font-weight:700;letter-spacing:.18em;font-size:12px;text-transform:uppercase}
+.next span{font-family:"ID";font-size:clamp(22px,3vw,30px);font-weight:600}
+.next .arr{width:52px;height:52px;border-radius:50%;background:var(--green);display:grid;place-items:center;flex:none}
+
+/* home */
+.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:50px;align-items:center}
+@media (max-width:980px){.hero{grid-template-columns:1fr}}
+.hero>*,.story>*,.grid2>*,.grid3>*{min-width:0}
+.idtop{flex-wrap:wrap}
+.idcard .chip{white-space:normal}
+@media (max-width:520px){.idcard{padding:22px}.avatar{width:84px;height:84px;font-size:30px}.sheet .sh,.sheet .row{grid-template-columns:30px 1fr 84px}.cbox strong{font-size:15px;word-break:normal;overflow-wrap:anywhere}.hero .ctas .btn{flex:1 1 auto;justify-content:center}}
+.hello{font-size:30px;color:var(--green)}
+.hero h1{font-size:clamp(54px,8.4vw,112px);margin:6px 0 18px}
+.hero .lead{font-size:20px;color:var(--ink2);max-width:620px}
+.hero .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.idcard{position:relative;padding:30px}
+.avatar{width:112px;height:112px;border-radius:50%;background:var(--green);color:#fff;display:grid;place-items:center;font-family:"ID";font-weight:600;font-size:40px;position:relative;box-shadow:0 0 0 10px rgba(31,122,92,.12);overflow:hidden}
+.avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.idtop{display:flex;align-items:center;gap:22px}
+.idtop h3{font-size:25px}
+.sheet{margin-top:26px;border:1px solid var(--line);border-radius:14px;overflow:hidden;font-size:14.5px}
+.sheet .sh{display:grid;grid-template-columns:36px 1fr 110px;background:#F7F6F2;border-bottom:1px solid var(--line);font-weight:700;color:var(--muted);font-size:12px;letter-spacing:.08em;text-transform:uppercase}
+.sheet .sh div,.sheet .row div{padding:10px 12px;border-right:1px solid var(--line)}
+.sheet .sh div:last-child,.sheet .row div:last-child{border-right:0}
+.sheet .row{display:grid;grid-template-columns:36px 1fr 110px;border-bottom:1px solid var(--line);transition:background .4s}
+.sheet .row:last-child{border-bottom:0}
+.sheet .row .n{color:var(--muted);text-align:center;background:#F7F6F2;font-weight:600}
+.sheet .row .st{font-weight:700;color:var(--muted);display:flex;align-items:center;gap:7px}
+.sheet .row.act{background:#F1F8F4}
+.sheet .row.done .st{color:var(--green)}
+.dot{width:9px;height:9px;border-radius:50%;background:#C9CDD1}
+.row.act .dot{background:#E3A008;animation:pulse 1s infinite}
+.row.done .dot{background:var(--green)}
+@keyframes pulse{50%{opacity:.3}}
+.valid{margin-top:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.valid .chip{transition:opacity .4s}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:64px}
+@media (max-width:860px){.kpis{grid-template-columns:1fr 1fr}}
+.kpi{padding:24px 24px 22px}
+.kpi b{display:block;font-family:"ID";font-weight:600;font-size:54px;letter-spacing:-.03em;line-height:1;color:var(--green)}
+.kpi span{display:block;margin-top:8px;font-weight:600;color:var(--ink2);font-size:15.5px;line-height:1.4}
+.contactband{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:860px){.contactband{grid-template-columns:1fr}}
+.cbox{display:flex;align-items:center;gap:16px;padding:18px 20px;text-decoration:none;transition:transform .2s}
+.cbox:hover{transform:translateY(-3px)}
+.cbox .ic{width:50px;height:50px;border-radius:14px;background:var(--green);display:grid;place-items:center;flex:none}
+.cbox.dk .ic{background:var(--ink)}
+.cbox small{display:block;font-weight:700;letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:var(--muted)}
+.cbox strong{font-size:16px;word-break:break-all}
+.vidcta{margin-top:22px;display:grid;grid-template-columns:1.2fr 1fr;align-items:stretch;overflow:hidden}
+@media (max-width:860px){.vidcta{grid-template-columns:1fr}}
+.vidcta .poster{position:relative;cursor:pointer;min-height:240px;background:#0f3d2e center/cover}
+.vidcta .poster:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,61,46,.15),rgba(15,61,46,0))}
+.play{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.95);display:grid;place-items:center;z-index:2;box-shadow:0 14px 34px rgba(0,0,0,.25);transition:transform .25s}
+.poster:hover .play{transform:translate(-50%,-50%) scale(1.08)}
+.vidcta .txt{padding:34px}
+
+/* timeline (à propos) */
+.story{display:grid;grid-template-columns:300px 1fr;gap:36px;align-items:start}
+@media (max-width:860px){.story{grid-template-columns:1fr}}
+.chapters{position:sticky;top:96px;display:flex;flex-direction:column;gap:6px}
+@media (max-width:860px){.chapters{position:static;flex-direction:row;overflow-x:auto;padding-bottom:6px}}
+.chapters button{all:unset;cursor:pointer;display:flex;gap:14px;align-items:center;padding:12px 14px;border-radius:14px;font-weight:600;color:var(--muted);transition:.25s;white-space:nowrap}
+.chapters button b{font-family:"ID";font-size:14px;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--line);flex:none;transition:.25s}
+.chapters button:hover{background:rgba(20,32,43,.05)}
+.chapters button.on{background:#fff;color:var(--ink);box-shadow:var(--sh)}
+.chapters button.on b{background:var(--green);border-color:var(--green);color:#fff}
+.chap{display:none;padding:38px}
+.chap.on{display:block;animation:pin .5s cubic-bezier(.2,.8,.2,1)}
+.chap .yr{font-family:"ID";font-weight:600;font-size:15px;color:var(--green);letter-spacing:.04em}
+.chap h3{font-size:clamp(28px,3vw,38px);margin:8px 0 16px}
+.chap p{margin-bottom:12px;color:var(--ink2)}
+.chap .chips{margin-top:18px}
+.chapnav{display:flex;gap:10px;margin-top:22px}
+.values .card{padding:28px}
+.values .num{font-family:"ID";font-weight:600;font-size:15px;color:var(--green)}
+.values h3{margin:10px 0 10px}
+
+/* passion */
+.passhero{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:center}
+@media (max-width:860px){.passhero{grid-template-columns:1fr}}
+.quote{font-size:clamp(26px,3vw,36px);line-height:1.3;color:var(--ink)}
+.dests{display:grid;grid-template-columns:repeat(auto-fill,minmax(210px,1fr));gap:16px}
+.dest{perspective:1000px;height:200px;cursor:pointer}
+.dest .in{position:relative;width:100%;height:100%;transition:transform .7s cubic-bezier(.2,.8,.2,1);transform-style:preserve-3d}
+.dest.flip .in{transform:rotateY(180deg)}
+.dest .f,.dest .b{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:18px;padding:20px;display:flex;flex-direction:column}
+.dest .f{background:#fff;border:1px solid var(--line);box-shadow:var(--sh)}
+.dest .b{background:var(--green);color:#fff;transform:rotateY(180deg);font-size:15px;line-height:1.45}
+.dest.next2 .f{background:var(--ink);color:#fff;border-color:var(--ink)}
+.dest.next2 .b{background:#24313d}
+.dest .f h3{font-size:24px;margin-top:auto}
+.dest .f .km{font-weight:700;font-size:13px;color:var(--muted);letter-spacing:.06em}
+.dest.next2 .f .km{color:#9FB0BC}
+.dest .bar{height:6px;border-radius:4px;background:var(--tint);margin-top:10px;overflow:hidden}
+.dest.next2 .bar{background:rgba(255,255,255,.12)}
+.dest .bar i{display:block;height:100%;background:var(--green);border-radius:4px;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.dest.next2 .bar i{background:var(--mint)}
+.dest .tag{font-weight:700;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--green)}
+.dest.next2 .tag{color:var(--mint)}
+.dest .hint{position:absolute;top:18px;right:18px;opacity:.45}
+.mads .card{padding:26px}
+.mads .ico{width:46px;height:46px;border-radius:13px;background:var(--tint);display:grid;place-items:center;margin-bottom:14px}
+
+/* réalisations */
+.fiche{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media (max-width:860px){.fiche{grid-template-columns:1fr 1fr}}
+.fiche .card{padding:20px 22px}
+.fiche small{display:block;font-weight:700;letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:var(--muted);margin-bottom:6px}
+.fiche strong{font-size:17px;line-height:1.35;display:block}
+.block{padding:34px}
+.block p{color:var(--ink2);margin-bottom:12px}
+.block p:last-child{margin-bottom:0}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:22px}
+.tabs button{all:unset;cursor:pointer;padding:11px 18px;border-radius:999px;font-weight:700;font-size:15px;border:1.5px solid var(--line);background:#fff;transition:.25s}
+.tabs button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tpanel{display:none}
+.tpanel.on{display:block;animation:pin .45s cubic-bezier(.2,.8,.2,1)}
+.tpanel ul{padding-left:20px;margin:10px 0 14px}
+.tpanel li{margin-bottom:6px;color:var(--ink2)}
+.tpanel li::marker{color:var(--green)}
+.reco{margin-top:16px;padding:18px 20px;border-radius:16px;background:var(--tint);color:#13563F;font-weight:600;display:flex;gap:14px;align-items:flex-start}
+.reco b{font-family:"ID";font-size:30px;line-height:1;color:var(--green)}
+.abc{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:18px 0}
+@media (max-width:860px){.abc{grid-template-columns:1fr 1fr}}
+.abc div{padding:16px;border-radius:14px;border:1.5px dashed rgba(31,122,92,.35);font-size:14.5px;line-height:1.45;position:relative}
+.abc div b{display:block;font-family:"ID";color:var(--green);font-size:22px}
+.chart{margin-top:10px}
+.chart svg{width:100%;height:auto;overflow:visible}
+.chart .tip{position:absolute;pointer-events:none;background:var(--ink);color:#fff;padding:8px 12px;border-radius:10px;font-size:13.5px;font-weight:600;opacity:0;transition:opacity .2s;white-space:nowrap;transform:translate(-50%,-110%)}
+.legend{display:flex;gap:18px;font-size:14px;font-weight:600;color:var(--muted);margin-top:8px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:7px;vertical-align:-1px}
+.refl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+@media (max-width:860px){.refl{grid-template-columns:1fr}}
+.refl .card{padding:26px}
+.refl .card.ok{border-top:5px solid var(--green)}
+.refl .card.up{border-top:5px solid #E3A008}
+.refl .card.lrn{border-top:5px solid var(--ink)}
+.refl ul{padding-left:18px;margin-top:10px}
+.refl li{margin-bottom:8px;color:var(--ink2);font-size:16px}
+.learn{display:grid;grid-template-columns:repeat(3,1fr);gap:0;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);background:#fff;box-shadow:var(--sh)}
+@media (max-width:860px){.learn{grid-template-columns:1fr}}
+.learn>div{padding:26px;border-right:1px solid var(--line)}
+.learn>div:last-child{border-right:0}
+.learn h4{font-family:"ID";font-weight:600;font-size:20px;margin-bottom:10px}
+.learn li{margin:0 0 7px 18px;color:var(--ink2);font-size:16px}
+/* stepper */
+.stepper{display:grid;grid-template-columns:330px 1fr;gap:0;overflow:hidden}
+@media (max-width:860px){.stepper{grid-template-columns:1fr}}
+.steps{background:var(--ink);color:#fff;padding:22px;display:flex;flex-direction:column;gap:6px}
+.steps button{all:unset;cursor:pointer;display:flex;gap:14px;align-items:center;padding:14px;border-radius:14px;transition:.25s;font-weight:600;color:#B9C4CC}
+.steps button b{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;border:1.5px solid rgba(255,255,255,.2);font-family:"ID";flex:none;transition:.25s}
+.steps button.on{background:rgba(255,255,255,.08);color:#fff}
+.steps button.on b{background:var(--mint);border-color:var(--mint);color:var(--ink)}
+.steps .clock{margin-top:auto;padding:14px;border-radius:14px;background:rgba(111,211,172,.12);color:#CFEFE1;font-size:14.5px}
+.steps .clock strong{display:block;font-family:"ID";font-size:28px;color:var(--mint)}
+.spanel{display:none;padding:34px}
+.spanel.on{display:block;animation:pin .45s cubic-bezier(.2,.8,.2,1)}
+.spanel h3{font-size:28px;margin:6px 0 14px}
+.spanel p{color:var(--ink2);margin-bottom:12px}
+.tools{margin-top:16px}
+.tools small{display:block;font-weight:700;letter-spacing:.16em;font-size:11px;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+.balance{display:grid;grid-template-columns:1fr auto 1fr;gap:18px;align-items:center}
+@media (max-width:860px){.balance{grid-template-columns:1fr}}
+.balance .side{padding:26px;text-align:center}
+.balance .side h3{font-size:30px}
+.balance .mid{display:flex;flex-direction:column;gap:10px}
+.balance .mid .chip{justify-content:center}
+.regions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}
+.regions span{width:52px;height:52px;border-radius:12px;display:grid;place-items:center;font-family:"ID";font-weight:600;background:#fff;border:1.5px solid var(--line);font-size:19px}
+.regions span.me{background:var(--green);color:#fff;border-color:var(--green)}
+/* points forts */
+.mapwrap{position:relative;height:640px;margin-top:10px}
+.mapwrap svg.lines{position:absolute;inset:0;width:100%;height:100%}
+.node{position:absolute;transform:translate(-50%,-50%);cursor:pointer;border:0;font-family:inherit;text-align:center;transition:transform .3s,box-shadow .3s}
+.node:hover,.node.on{transform:translate(-50%,-50%) scale(1.06)}
+.node.center{width:170px;height:170px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;cursor:default;font-family:"ID";font-size:24px;font-weight:600;box-shadow:0 0 0 14px rgba(20,32,43,.06)}
+.node.center:hover{transform:translate(-50%,-50%)}
+.node.k,.node.s{width:200px;padding:16px 14px;border-radius:18px;font-weight:700;font-size:16px;line-height:1.3;box-shadow:var(--sh)}
+.node.k{background:var(--green);color:#fff}
+.node.s{background:#fff;color:var(--ink);border:1.5px solid var(--line)}
+.node small{display:block;font-weight:700;font-size:11px;letter-spacing:.14em;opacity:.75;margin-bottom:4px}
+.node.on{box-shadow:0 0 0 5px rgba(111,211,172,.5),var(--sh)}
+.detail{padding:30px;margin-top:22px;min-height:180px}
+.detail h3{font-size:28px;margin:8px 0 12px}
+.detail p{color:var(--ink2);margin-bottom:10px}
+@media (max-width:860px){
+ .mapwrap{height:auto;display:grid;grid-template-columns:1fr 1fr;gap:12px}
+ .mapwrap svg.lines{display:none}
+ .node{position:static;transform:none!important;width:auto!important}
+ .node.center{grid-column:1/-1;width:auto;height:auto;border-radius:18px;padding:18px}
+}
+/* ouverture */
+.open .card{padding:28px}
+.open .big{font-family:"ID";font-weight:600;font-size:46px;color:var(--green);letter-spacing:-.03em;line-height:1}
+.langs .l{margin:16px 0}
+.langs .l div{display:flex;justify-content:space-between;font-weight:700}
+.langs .bar{height:10px;border-radius:6px;background:var(--tint);margin-top:8px;overflow:hidden}
+.langs .bar i{display:block;height:100%;width:0;border-radius:6px;background:var(--green);transition:width 1.3s cubic-bezier(.2,.8,.2,1)}
+.hello-words{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+.hello-words span{padding:10px 16px;border-radius:999px;background:#fff;border:1.5px solid var(--line);font-weight:700;transition:.3s;cursor:default}
+.hello-words span:hover{background:var(--ink);color:#fff;transform:translateY(-3px)}
+/* footer */
+footer{margin-top:40px;background:var(--ink);color:#C9D3DA;padding:46px 0 30px}
+footer .wrap{display:grid;grid-template-columns:1.3fr 1fr;gap:30px}
+@media (max-width:860px){footer .wrap{grid-template-columns:1fr}}
+footer h3{color:#fff;font-size:28px}
+footer a{color:#fff}
+footer .fl{display:flex;flex-direction:column;gap:10px}
+footer .copy{grid-column:1/-1;border-top:1px solid rgba(255,255,255,.1);padding-top:20px;font-size:14px;color:#8FA0AC}
+/* modal */
+dialog{border:0;border-radius:22px;padding:0;max-width:min(1100px,94vw);width:100%;background:#000;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.5)}
+dialog::backdrop{background:rgba(10,18,25,.78);backdrop-filter:blur(4px)}
+dialog video{width:100%;aspect-ratio:16/9;background:#000}
+dialog .x{position:absolute;top:12px;right:12px;width:42px;height:42px;border-radius:50%;border:0;background:rgba(255,255,255,.92);cursor:pointer;font-size:20px;z-index:3}
+.inlinevid{overflow:hidden;border-radius:var(--r);box-shadow:var(--sh);background:#000}
+.inlinevid video{width:100%;aspect-ratio:16/9}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#accueil"><b>MC</b>MATHYS COURTAULY</a>
+    <nav class="main" id="nav">
+      <a href="#accueil">Accueil</a>
+      <a href="#decouvrez-moi">Découvrez-moi</a>
+      <a href="#passion">Ma passion</a>
+      <a href="#iut">À l'IUT</a>
+      <a href="#entreprise">En entreprise</a>
+      <a href="#points-forts">Points forts</a>
+      <a href="#ouverture">Ouverture</a>
+    </nav>
+    <a class="btn pri cvbtn" href="assets/cv/CV_Mathys_Courtauly.pdf" download>
+      <svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>CV</a>
+    <button class="burger" id="burger" aria-label="Menu"><span></span><span></span><span></span></button>
+  </div>
+  <div class="progress" id="progress"></div>
+</header>
+
+<main>
+<!-- ================= ACCUEIL ================= -->
+<section class="page" id="p-accueil" data-route="accueil">
+ <div class="wrap">
+  <div class="hero">
+   <div>
+    <div class="serif hello rv">Bonjour et bienvenue,</div>
+    <h1 class="disp rv" style="--d:.08s">Mathys<br>Courtauly</h1>
+    <p class="lead rv" style="--d:.16s">Je suis en 3<sup>e</sup> année de BUT GEA, parcours Gestion comptable, fiscale et financière, et alternant au service comptabilité de la <b>CPAM de l'Indre</b>, où je m'occupe de la trésorerie. Ce portfolio présente mon parcours, mes réalisations et ce qui me motive pour la suite&nbsp;: le <b>contrôle de gestion</b>.</p>
+    <div class="ctas rv" style="--d:.24s">
+     <button class="btn pri" data-video><svg width="16" height="16" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="#fff"/></svg>Voir mon CV vidéo</button>
+     <a class="btn sec" href="assets/cv/CV_Mathys_Courtauly.pdf" download><svg width="16" height="16" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="#14202B" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Télécharger mon CV</a>
+     <a class="btn sec" href="#contact"><svg width="16" height="16" viewBox="0 0 24 24"><rect x="2.5" y="4.5" width="19" height="15" rx="3" fill="none" stroke="#14202B" stroke-width="2.2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5" fill="none" stroke="#14202B" stroke-width="2.2"/></svg>Me contacter</a>
+    </div>
+   </div>
+   <div class="card idcard rv" style="--d:.2s">
+    <div class="idtop">
+     <div class="avatar">MC</div>
+     <div><h3>Mathys Courtauly</h3><div class="muted" style="font-weight:600">20 ans · Châteauroux</div>
+      <div class="chips" style="margin-top:10px"><span class="chip"><i></i>Mobile dans toute la France</span></div></div>
+    </div>
+    <div class="sheet" aria-label="Ma matinée de trésorerie">
+     <div class="sh"><div></div><div>Trésorerie du jour</div><div>Statut</div></div>
+     <div class="row" data-r><div class="n">1</div><div>Identification des flux</div><div class="st"><span class="dot"></span><span>—</span></div></div>
+     <div class="row" data-r><div class="n">2</div><div>Rapprochement &amp; lettrage</div><div class="st"><span class="dot"></span><span>—</span></div></div>
+     <div class="row" data-r><div class="n">3</div><div>Saisie des dépenses</div><div class="st"><span class="dot"></span><span>—</span></div></div>
+     <div class="row" data-r><div class="n">4</div><div>Encaissement des créances</div><div class="st"><span class="dot"></span><span>—</span></div></div>
+    </div>
+    <div class="valid"><span class="muted" style="font-size:14.5px;font-weight:600">Ma mission principale, chaque matin</span><span class="chip dark" id="validchip" style="opacity:.25"><i></i>Validée avant 13 h 30</span></div>
+   </div>
+  </div>
+
+  <div class="kpis">
+   <div class="card kpi rv"><b data-count="13">0</b><span>mois d'alternance à la CPAM de l'Indre</span></div>
+   <div class="card kpi rv" style="--d:.08s"><b data-count="8">0</b><span>semaines de stage dans le même service</span></div>
+   <div class="card kpi rv" style="--d:.16s"><b data-count="6">0</b><span>CPAM du Centre-Val de Loire pour les oppositions</span></div>
+   <div class="card kpi rv" style="--d:.24s"><b data-count="2027">0</b><span>entrée en master contrôle de gestion, en alternance</span></div>
+  </div>
+
+  <div class="card vidcta rv">
+   <div class="poster" data-video style="background-image:url(assets/video/poster.jpg)"><div class="play"><svg width="30" height="30" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="#1F7A5C"/></svg></div></div>
+   <div class="txt">
+    <div class="lab">CV vidéo</div>
+    <h3 style="font-size:30px;margin:10px 0 12px">Mon parcours en 1 min 43</h3>
+    <p class="muted">Ma présentation en vidéo&nbsp;: mes études, mon alternance, mes expériences et mon projet. Je l'ai entièrement montée autour de ma voix.</p>
+    <button class="btn ink" data-video style="margin-top:18px"><svg width="14" height="14" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z" fill="#fff"/></svg>Lancer la vidéo</button>
+   </div>
+  </div>
+
+  <div id="contact" style="scroll-margin-top:90px"></div>
+  <h2 class="sec rv">Me contacter</h2>
+  <div class="contactband">
+   <a class="card cbox rv" href="mailto:courtaulymathys@gmail.com"><span class="ic"><svg width="24" height="20" viewBox="0 0 44 34"><rect x="2" y="2" width="40" height="30" rx="5" fill="none" stroke="#fff" stroke-width="3.5"/><path d="M4 5l18 14L40 5" fill="none" stroke="#fff" stroke-width="3.5" stroke-linejoin="round"/></svg></span><span><small>Mail</small><strong>courtaulymathys@gmail.com</strong></span></a>
+   <a class="card cbox dk rv" style="--d:.08s" href="https://www.linkedin.com/search/results/people/?keywords=Mathys%20Courtauly" target="_blank" rel="noopener"><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="12" cy="8" r="4.2" fill="none" stroke="#fff" stroke-width="2.2"/><path d="M3.8 21c1.2-4.2 4.4-6.2 8.2-6.2s7 2 8.2 6.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg></span><span><small>LinkedIn</small><strong>Mathys Courtauly</strong></span></a>
+   <a class="card cbox rv" style="--d:.16s" href="assets/cv/CV_Mathys_Courtauly.pdf" download><span class="ic"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 3v12m0 0-5-5m5 5 5-5M4 20h16" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span><small>CV</small><strong>Télécharger (PDF)</strong></span></a>
+  </div>
+
+  <a class="next rv" href="#decouvrez-moi"><div><small>Page suivante</small><span>Découvrez mon parcours</span></div><span class="arr"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+ </div>
+</section>
+
+<!-- ================= DÉCOUVREZ-MOI ================= -->
+<section class="page" id="p-decouvrez-moi" data-route="decouvrez-moi">
+ <div class="wrap">
+  <div class="phead">
+   <div class="lab rv">Découvrez-moi</div>
+   <h1 class="disp rv" style="--d:.06s">Un parcours qui va vers le concret</h1>
+   <p class="rv" style="--d:.12s">Je viens d'Orléans, j'étudie à Châteauroux et je me forme en entreprise depuis 2026. Je suis quelqu'un de curieux, qui a besoin de comprendre comment les choses fonctionnent. C'est ce qui m'a mené de l'économie au lycée jusqu'à la trésorerie d'une caisse d'assurance maladie, et bientôt vers le contrôle de gestion.</p>
+  </div>
+
+  <div class="story">
+   <div class="chapters" id="chapters">
+    <button class="on" data-c="0"><b>1</b>Le lycée</button>
+    <button data-c="1"><b>2</b>Le BUT GEA</button>
+    <button data-c="2"><b>3</b>Premiers pas</button>
+    <button data-c="3"><b>4</b>La CPAM</button>
+    <button data-c="4"><b>5</b>Et ensuite</button>
+   </div>
+   <div>
+    <div class="card chap on">
+     <div class="yr">ORLÉANS · 2021 – 2024</div>
+     <h3>L'économie comme point de départ</h3>
+     <p>Au lycée Sainte-Croix Saint-Euverte, à Orléans, j'ai choisi les spécialités <b>SES</b> et <b>LLCE anglais</b>. Les sciences économiques et sociales étaient ma matière préférée&nbsp;: c'est là que j'ai découvert l'économie et le fonctionnement des entreprises.</p>
+     <p>J'avais envie de passer à quelque chose de plus concret, plus proche de la gestion au quotidien. Le BUT GEA s'est imposé comme la suite logique.</p>
+     <div class="chips"><span class="chip"><i></i>Bac général</span><span class="chip"><i></i>SES</span><span class="chip"><i></i>LLCE anglais</span></div>
+    </div>
+    <div class="card chap">
+     <div class="yr">CHÂTEAUROUX · DEPUIS 2024</div>
+     <h3>Le BUT GEA, parcours GC2F</h3>
+     <p>J'ai intégré le BUT Gestion des entreprises et des administrations à l'<b>IUT de l'Indre</b> (Université d'Orléans). En 2<sup>e</sup> année, j'ai choisi le parcours <b>Gestion comptable, fiscale et financière</b>.</p>
+     <p>Les cours de comptabilité, de gestion financière et de contrôle de gestion m'ont donné les bases que j'utilise aujourd'hui en entreprise. Les SAÉ m'ont appris à travailler en équipe sur des cas réels d'entreprise.</p>
+     <div class="chips"><span class="chip"><i></i>Comptabilité</span><span class="chip"><i></i>Fiscalité</span><span class="chip"><i></i>Finance</span><span class="chip"><i></i>Contrôle de gestion</span></div>
+    </div>
+    <div class="card chap">
+     <div class="yr">2025</div>
+     <h3>Premiers pas dans le monde du travail</h3>
+     <p>En 1<sup>re</sup> année, j'ai fait mon stage à <b>La Banque Postale</b> à Orléans, où j'ai participé à la gestion d'une entreprise et à l'optimisation de la gestion des stocks.</p>
+     <p>En parallèle, j'ai enchaîné les <b>missions d'intérim</b>&nbsp;: livreur chez Darty, missions à l'aéroport, inventaires, contrôle qualité. Des univers très différents, qui m'ont appris à m'adapter vite, à être fiable et à travailler avec des équipes que je ne connaissais pas.</p>
+     <div class="chips"><span class="chip"><i></i>Stage Banque Postale</span><span class="chip"><i></i>Intérim</span><span class="chip"><i></i>Adaptabilité</span></div>
+    </div>
+    <div class="card chap">
+     <div class="yr">AVRIL 2026 → AOÛT 2027</div>
+     <h3>La CPAM de l'Indre, du stage à l'alternance</h3>
+     <p>En 2<sup>e</sup> année, j'ai effectué mon stage de huit semaines au <b>service comptabilité de la CPAM de l'Indre</b>. J'y ai pris en charge la trésorerie quotidienne et le traitement des oppositions.</p>
+     <p>À la fin du stage, j'ai passé l'entretien pour l'alternance et j'ai été retenu. Depuis juillet 2026, je continue dans le même service pour ma 3<sup>e</sup> année, avec de plus en plus d'autonomie.</p>
+     <div class="chips"><span class="chip"><i></i>Trésorerie</span><span class="chip"><i></i>Oppositions</span><span class="chip dark"><i></i>Alternance</span></div>
+    </div>
+    <div class="card chap">
+     <div class="yr">SEPTEMBRE 2027</div>
+     <h3>Cap sur le contrôle de gestion</h3>
+     <p>Mon stage et mon alternance m'ont montré ce qui me plaît le plus&nbsp;: comprendre pourquoi chaque étape existe, analyser les chiffres et voir leur impact réel sur une structure. C'est exactement ce que fait un <b>contrôleur de gestion</b>.</p>
+     <p>Je vise donc un <b>master en contrôle de gestion, en alternance</b>, en priorité en IAE. Je quitterai Châteauroux après mon BUT et je suis mobile partout en France.</p>
+     <div class="chips"><span class="chip dark"><i></i>Master contrôle de gestion</span><span class="chip"><i></i>Alternance</span><span class="chip line">Mobile dans toute la France</span></div>
+    </div>
+    <div class="chapnav"><button class="btn sec" id="cprev">← Précédent</button><button class="btn ink" id="cnext">Suivant →</button></div>
+   </div>
+  </div>
+
+  <h2 class="sec rv">Ce qui compte pour moi</h2>
+  <div class="grid3 values">
+   <div class="card rv"><div class="num">01</div><h3>Comprendre</h3><p class="muted">Je ne me contente pas d'appliquer une procédure. J'ai besoin de savoir pourquoi elle existe et ce qu'elle garantit. C'est ce qui me fait poser beaucoup de questions, et progresser vite.</p></div>
+   <div class="card rv" style="--d:.08s"><div class="num">02</div><h3>Faire un travail fiable</h3><p class="muted">À la CPAM, chaque opération est vérifiée par un valideur. J'ai appris à rendre un travail propre et documenté, qu'un collègue peut contrôler rapidement.</p></div>
+   <div class="card rv" style="--d:.16s"><div class="num">03</div><h3>Avancer avec l'équipe</h3><p class="muted">Mieux vaut poser une question que d'avancer avec un doute. Dans un service où tout s'enchaîne, la communication fait partie du travail.</p></div>
+  </div>
+
+  <h2 class="sec rv">Mon CV vidéo</h2>
+  <div class="inlinevid rv"><video controls preload="none" poster="assets/video/poster.jpg"><source src="assets/video/cv-video.mp4" type="video/mp4"></video></div>
+
+  <a class="next rv" href="#passion"><div><small>Page suivante</small><span>Ma passion</span></div><span class="arr"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+ </div>
+</section>
+
+<!-- ================= PASSION ================= -->
+<section class="page" id="p-passion" data-route="passion">
+ <div class="wrap">
+  <div class="passhero">
+   <div class="phead" style="margin-bottom:0">
+    <div class="lab rv">Ma passion</div>
+    <h1 class="disp rv" style="--d:.06s">Comprendre le monde, et aller le voir</h1>
+    <p class="rv" style="--d:.12s">Je m'intéresse à beaucoup de choses, mais ce qui me passionne le plus, c'est la <b>géographie</b> et l'<b>histoire</b>. Je peux passer une soirée devant un documentaire Arte ou enchaîner les vidéos YouTube sur l'histoire d'un pays, d'une ville ou d'une frontière. Et dès que je peux, j'aime aller voir sur place.</p>
+   </div>
+   <div class="card rv" style="--d:.15s;padding:34px">
+    <p class="serif quote">« Quand je découvre un pays, j'ai envie de comprendre pourquoi il est comme il est&nbsp;: son histoire, sa géographie, sa façon de vivre. »</p>
+    <div class="chips" style="margin-top:20px"><span class="chip"><i></i>Géographie</span><span class="chip"><i></i>Histoire</span><span class="chip"><i></i>Documentaires</span><span class="chip"><i></i>Sport</span><span class="chip dark"><i></i>Voyages</span></div>
+   </div>
+  </div>
+
+  <h2 class="sec rv">Mon carnet de voyage <span class="muted" style="font-size:.5em;font-family:DM;font-weight:600;letter-spacing:0">— cliquez sur une carte</span></h2>
+  <p class="rv muted" style="margin:-8px 0 20px;font-weight:600">Distances à vol d'oiseau depuis Châteauroux, jusqu'à la capitale du pays.</p>
+  <div class="dests" id="dests">
+   <div class="dest rv" data-km="920"><div class="in"><div class="f"><span class="tag">Déjà visité</span><svg class="hint" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Irlande</h3><span class="km">≈ 920 km</span><div class="bar"><i></i></div></div><div class="b"><b>Séjour en famille d'accueil.</b> Vivre au quotidien chez des Irlandais, en anglais du matin au soir&nbsp;: c'est là que j'ai vraiment progressé à l'oral.</div></div></div>
+   <div class="dest rv" data-km="540" style="--d:.05s"><div class="in"><div class="f"><span class="tag">Déjà visité</span><svg class="hint" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Royaume-Uni</h3><span class="km">≈ 540 km</span><div class="bar"><i></i></div></div><div class="b">Le pays de la langue que j'ai choisie en spécialité au lycée, et une histoire très liée à celle de la France.</div></div></div>
+   <div class="dest rv" data-km="1110" style="--d:.1s"><div class="in"><div class="f"><span class="tag">Déjà visité</span><svg class="hint" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Autriche</h3><span class="km">≈ 1 110 km</span><div class="bar"><i></i></div></div><div class="b">Un pays au cœur de l'histoire européenne, entre les Alpes et le Danube.</div></div></div>
+   <div class="dest rv" data-km="2050" style="--d:.15s"><div class="in"><div class="f"><span class="tag">Déjà visité</span><svg class="hint" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Grèce</h3><span class="km">≈ 2 050 km</span><div class="bar"><i></i></div></div><div class="b">Le berceau de l'histoire antique, que l'on étudie à l'école et que l'on comprend vraiment sur place.</div></div></div>
+   <div class="dest rv" data-km="2270" style="--d:.2s"><div class="in"><div class="f"><span class="tag">Déjà visité</span><svg class="hint" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Turquie</h3><span class="km">≈ 2 270 km</span><div class="bar"><i></i></div></div><div class="b">Un pays entre l'Europe et l'Asie, au carrefour de plusieurs cultures.</div></div></div>
+   <div class="dest next2 rv" data-km="6770" style="--d:.25s"><div class="in"><div class="f"><span class="tag">Prochainement</span><svg class="hint" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Martinique</h3><span class="km">≈ 6 770 km</span><div class="bar"><i></i></div></div><div class="b">Un voyage en famille prévu en 2027, pour découvrir la culture antillaise.</div></div></div>
+   <div class="dest next2 rv" data-km="10510" style="--d:.3s"><div class="in"><div class="f"><span class="tag">Prochainement</span><svg class="hint" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Malaisie</h3><span class="km">≈ 10 510 km</span><div class="bar"><i></i></div></div><div class="b">Kuala Lumpur, Penang et Langkawi, entre amis. Un voyage que j'organise moi-même&nbsp;: itinéraire, vols, hôtels et budget.</div></div></div>
+   <div class="dest next2 rv" data-km="9340" style="--d:.35s"><div class="in"><div class="f"><span class="tag">Prochainement</span><svg class="hint" width="18" height="18" viewBox="0 0 24 24"><path d="M4 12a8 8 0 0 1 14-5.3M20 12a8 8 0 0 1-14 5.3M18 3v4h-4M6 21v-4h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg><h3>Vietnam</h3><span class="km">≈ 9 340 km</span><div class="bar"><i></i></div></div><div class="b">Le prochain voyage à préparer, pour découvrir l'Asie du Sud-Est un peu plus loin.</div></div></div>
+  </div>
+
+  <h2 class="sec rv">Ce que ma passion m'apprend</h2>
+  <div class="grid2 mads">
+   <div class="card rv"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" fill="none" stroke="#1F7A5C" stroke-width="2.4"/><path d="M16.5 16.5 21 21" stroke="#1F7A5C" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>La curiosité</h3><p class="muted" style="margin-top:8px">Chercher à comprendre avant de juger. C'est le même réflexe qui me fait demander, au travail, pourquoi une procédure est construite d'une certaine façon.</p></div>
+   <div class="card rv" style="--d:.08s"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="15" rx="3" fill="none" stroke="#1F7A5C" stroke-width="2.4"/><path d="M3 10h18M8 3v4M16 3v4" stroke="#1F7A5C" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>L'organisation et le budget</h3><p class="muted" style="margin-top:8px">Je finance mes voyages avec mon salaire d'alternant. Préparer un itinéraire, comparer les vols et les hôtels et tenir un budget, c'est de la gestion appliquée à mes projets.</p></div>
+   <div class="card rv"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M4 7h16M4 12h10M4 17h13" stroke="#1F7A5C" stroke-width="2.4" stroke-linecap="round"/></svg></div><h3>L'aisance en anglais</h3><p class="muted" style="margin-top:8px">Mon séjour en famille d'accueil en Irlande et mes voyages m'obligent à parler anglais en situation réelle. Mon niveau actuel est B2.</p></div>
+   <div class="card rv" style="--d:.08s"><div class="ico"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18zm-9 9h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z" fill="none" stroke="#1F7A5C" stroke-width="2"/></svg></div><h3>L'adaptabilité</h3><p class="muted" style="margin-top:8px">Nouvelle langue, nouvelles habitudes, imprévus de transport&nbsp;: en voyage, on apprend à garder son calme et à trouver une solution.</p></div>
+  </div>
+
+  <a class="next rv" href="#iut"><div><small>Page suivante</small><span>Mes réalisations à l'IUT</span></div><span class="arr"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+ </div>
+</section>
+
+<!-- ================= IUT ================= -->
+<section class="page" id="p-iut" data-route="iut">
+ <div class="wrap">
+  <div class="phead">
+   <div class="lab rv">Réalisations à l'IUT · BUT 2</div>
+   <h1 class="disp rv" style="--d:.06s">SAÉ Contrôle de gestion&nbsp;: conseiller la direction d'un groupe industriel</h1>
+   <p class="rv" style="--d:.12s">Le travail universitaire dont je suis le plus satisfait, parce qu'il correspond exactement au métier que je vise. En équipe de quatre, nous avons joué le rôle de conseillers auprès de la direction du groupe Hydrauméca et de sa filiale Hydrautex.</p>
+  </div>
+  <div class="fiche">
+   <div class="card rv"><small>Quand</small><strong>Semestre 4<br>2025 – 2026</strong></div>
+   <div class="card rv" style="--d:.06s"><small>Équipe</small><strong>4 étudiants<br>BUT GEA 2 GCFF</strong></div>
+   <div class="card rv" style="--d:.12s"><small>Cas étudié</small><strong>Groupe Hydrauméca,<br>filiale Hydrautex</strong></div>
+   <div class="card rv" style="--d:.18s"><small>Livrable</small><strong>Dossier de conseil<br>en 3 missions</strong></div>
+  </div>
+
+  <h2 class="sec rv">Le contexte et les objectifs</h2>
+  <div class="card block rv">
+   <p>La direction se posait trois questions&nbsp;: <b>ses coûts de revient sont-ils justes&nbsp;?</b> <b>Sa situation financière est-elle saine&nbsp;?</b> <b>Comment prévoir ses ventes et sa trésorerie pour l'année suivante&nbsp;?</b></p>
+   <p>Notre objectif&nbsp;: analyser les données de l'entreprise, faire les calculs, puis formuler des recommandations claires et chiffrées, comme le ferait un contrôleur de gestion.</p>
+  </div>
+
+  <h2 class="sec rv">Notre démarche, mission par mission</h2>
+  <div class="card block rv">
+   <div class="tabs" data-tabs="sae"><button class="on">1 · Calcul des coûts</button><button>2 · Diagnostic financier</button><button>3 · Prévisions &amp; budgets</button></div>
+   <div class="tpanel on" data-tp="sae">
+    <h3>Remplacer les centres d'analyse par la méthode ABC</h3>
+    <p style="margin-top:10px">Nous avons d'abord montré que la méthode des centres d'analyse ne reflétait pas les vrais coûts. Par exemple, entre février et mars, les heures de main-d'œuvre directe de l'atelier 1 augmentaient de 1,7&nbsp;% alors que ses charges baissaient de 2,14&nbsp;%&nbsp;: l'unité de répartition n'expliquait pas la consommation de ressources.</p>
+    <p>Nous avons donc mis en place la <b>méthode ABC</b> (comptabilité par activités), en quatre étapes&nbsp;:</p>
+    <div class="abc"><div><b>1</b>Découper les centres en activités élémentaires</div><div><b>2</b>Choisir un inducteur de coût par activité (nombre de commandes, de lots, de références…)</div><div><b>3</b>Calculer le coût unitaire de chaque inducteur</div><div><b>4</b>Imputer les coûts aux produits E311, E312 et E313</div></div>
+    <div class="reco"><b>✕</b><span>Notre recommandation&nbsp;: refuser la commande exceptionnelle de 2 000 ensembles E313. Avec la méthode ABC, le coût de revient unitaire atteint environ 133&nbsp;€ pour un prix proposé de 120&nbsp;€, soit une perte d'environ 13&nbsp;€ par ensemble vendu.</span></div>
+   </div>
+   <div class="tpanel" data-tp="sae">
+    <h3>Analyser la santé financière de l'entreprise</h3>
+    <ul>
+     <li>Vérification de la balance, du bilan et du compte de résultat (équilibre, cohérence des comptes, report du résultat).</li>
+     <li>Construction du <b>bilan fonctionnel</b> et calcul du FRNG, du BFR et de la trésorerie nette.</li>
+     <li>Calcul des <b>soldes intermédiaires de gestion</b> et des principaux ratios (taux de marge brute d'exploitation, taux de marge bénéficiaire…).</li>
+    </ul>
+    <div class="grid2" style="gap:14px;margin-top:6px">
+     <div class="reco" style="margin:0"><b>+</b><span>Points forts&nbsp;: un FRNG positif (163 jours de chiffre d'affaires) et une trésorerie nette positive de plus de 13 M€.</span></div>
+     <div class="reco" style="margin:0;background:#FDF3DC;color:#7A5300"><b style="color:#C58A00">!</b><span>Point de vigilance&nbsp;: un BFR d'exploitation élevé. Nous avons recommandé de mieux gérer les stocks et les créances clients, et de choisir un financement adapté.</span></div>
+    </div>
+   </div>
+   <div class="tpanel" data-tp="sae">
+    <h3>Prévoir les ventes et construire les budgets</h3>
+    <ul>
+     <li>Analyse de la tendance des ventes sur dix ans avec plusieurs méthodes d'ajustement (points extrêmes, moindres carrés).</li>
+     <li>Calcul de <b>coefficients saisonniers</b> pour répartir les prévisions mois par mois.</li>
+     <li>Construction du <b>budget des ventes</b>, puis des budgets d'encaissement et de trésorerie.</li>
+    </ul>
+    <div class="chart" id="chart" style="position:relative"></div>
+    <div class="legend"><span><i style="background:#1F7A5C"></i>Ventes groupe A</span><span><i style="background:#9FD0BB"></i>Ventes groupe B</span><span class="muted" style="font-weight:500">Budget des ventes HT, en milliers d'euros · survolez les barres</span></div>
+   </div>
+  </div>
+
+  <h2 class="sec rv">Ma contribution et les résultats</h2>
+  <div class="grid2">
+   <div class="card block rv"><div class="lab">Ma contribution</div><p style="margin-top:12px">Nous avons travaillé à quatre sur l'ensemble du dossier. J'ai participé aux calculs et à la rédaction des trois missions, en particulier à l'analyse des coûts avec la méthode ABC, puis à la mise en commun du rapport final.</p></div>
+   <div class="card block rv" style="--d:.08s"><div class="lab">Les résultats</div><p style="margin-top:12px">Un dossier complet qui répond aux trois questions de la direction&nbsp;: des coûts recalculés par activité, une décision chiffrée sur la commande exceptionnelle, un diagnostic financier avec des recommandations et des budgets prévisionnels pour l'année suivante.</p></div>
+  </div>
+
+  <h2 class="sec rv">Avec du recul</h2>
+  <div class="refl">
+   <div class="card ok rv"><h3>Ce qui a bien fonctionné</h3><ul><li>Une méthode ABC construite étape par étape, avec un inducteur justifié pour chaque activité.</li><li>Une recommandation claire et chiffrée sur la commande exceptionnelle.</li><li>Un diagnostic financier complet, des comptes jusqu'aux recommandations.</li></ul></div>
+   <div class="card up rv" style="--d:.08s"><h3>Ce que j'améliorerais</h3><ul><li>Relire davantage les calculs&nbsp;: certains montants n'étaient pas identiques entre le texte et les tableaux.</li><li>Prévoir plus de temps pour une relecture commune avant de rendre le dossier.</li><li>Être plus synthétique dans la rédaction.</li></ul></div>
+   <div class="card lrn rv" style="--d:.16s"><h3>Ce que j'en retiens</h3><ul><li>Un chiffre n'a de valeur que s'il aide à prendre une décision.</li><li>Le choix de la méthode de calcul change complètement la rentabilité d'un produit.</li><li>Le contrôle de gestion est le métier que je veux faire.</li></ul></div>
+  </div>
+  <h2 class="sec rv">Ce que j'ai appris</h2>
+  <div class="learn rv">
+   <div><h4>Savoirs</h4><ul><li>Méthode ABC et coûts complets</li><li>Bilan fonctionnel, FRNG, BFR, SIG</li><li>Prévisions des ventes et budgets</li></ul></div>
+   <div><h4>Savoir-faire</h4><ul><li>Construire des tableaux de calcul sur Excel</li><li>Justifier un choix d'inducteur</li><li>Rédiger une recommandation chiffrée</li></ul></div>
+   <div><h4>Savoir-être</h4><ul><li>Travailler en équipe et se répartir les tâches</li><li>Respecter une échéance commune</li><li>Rigueur dans la vérification</li></ul></div>
+  </div>
+
+  <a class="next rv" href="#entreprise"><div><small>Page suivante</small><span>Mes réalisations en entreprise</span></div><span class="arr"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+ </div>
+</section>
+
+<!-- ================= ENTREPRISE ================= -->
+<section class="page" id="p-entreprise" data-route="entreprise">
+ <div class="wrap">
+  <div class="phead">
+   <div class="lab rv">Réalisations professionnelles · BUT 2</div>
+   <h1 class="disp rv" style="--d:.06s">Gérer la trésorerie de la CPAM de l'Indre</h1>
+   <p class="rv" style="--d:.12s">Mon stage de 2<sup>e</sup> année, de huit semaines, au service comptabilité de la Caisse primaire d'assurance maladie de l'Indre. Une mission concrète et quotidienne, avec une question qui a guidé tout mon stage&nbsp;: <b>comment aller vite sans jamais se tromper&nbsp;?</b></p>
+  </div>
+  <div class="fiche">
+   <div class="card rv"><small>Structure</small><strong>CPAM de l'Indre<br>environ 162 salariés</strong></div>
+   <div class="card rv" style="--d:.06s"><small>Service</small><strong>Comptabilité<br>8 agents</strong></div>
+   <div class="card rv" style="--d:.12s"><small>Période</small><strong>Stage de 8 semaines<br>printemps 2026</strong></div>
+   <div class="card rv" style="--d:.18s"><small>Suite</small><strong>Alternance dans le<br>même service</strong></div>
+  </div>
+
+  <h2 class="sec rv">Le contexte</h2>
+  <div class="grid2">
+   <div class="card block rv"><p>La CPAM est un organisme de droit privé chargé d'une mission de service public&nbsp;: elle gère l'assurance maladie des quelque 200 000 assurés de l'Indre. Le service comptabilité gère tous ses flux financiers&nbsp;: les paiements, leur enregistrement, les encaissements et les contrôles.</p><p>Chaque jour, le service traite un grand volume d'opérations, avec des délais impossibles à repousser et un effectif limité par les contraintes budgétaires.</p></div>
+   <div class="card block rv" style="--d:.08s"><div class="lab">Mes objectifs</div><ul style="padding-left:20px;margin-top:12px;color:var(--ink2)"><li style="margin-bottom:8px">Réaliser la trésorerie chaque jour, <b>validée avant 13 h 30</b>, car un retard bloque toute la chaîne.</li><li style="margin-bottom:8px">Être <b>fiable</b>&nbsp;: une erreur sur des fonds publics a des conséquences directes pour les assurés.</li><li>Traiter les <b>oppositions</b> dans le délai légal de 15 jours.</li></ul></div>
+  </div>
+
+  <h2 class="sec rv">Ma démarche&nbsp;: une matinée de trésorerie en 4 temps</h2>
+  <div class="card stepper rv">
+   <div class="steps" id="steps">
+    <button class="on"><b>1</b>Identifier les flux</button>
+    <button><b>2</b>Rapprocher et lettrer</button>
+    <button><b>3</b>Saisir les dépenses</button>
+    <button><b>4</b>Encaisser les créances</button>
+    <div class="clock"><strong>13 h 30</strong>Heure limite de validation de la trésorerie</div>
+   </div>
+   <div>
+    <div class="spanel on"><div class="lab">Étape 1</div><h3>Identifier les flux de la veille</h3><p>Je récupère les extraits de compte de la veille, puis j'identifie chaque virement reçu&nbsp;: remboursement d'indu, franchise médicale, paiement lié à la complémentaire santé solidaire…</p><p>Cette étape est fondamentale&nbsp;: elle détermine dans quel outil et sur quel compte chaque somme sera affectée. Je note tout sur l'extrait, qui devient à la fois mon support de travail et un document de traçabilité pour le valideur.</p><div class="tools"><small>Outils</small><div class="chips"><span class="chip line">COREO</span><span class="chip line">Banque en ligne</span><span class="chip line">PCL</span><span class="chip line">DETTE</span><span class="chip line">Medialog+</span><span class="chip line">Image</span></div></div></div>
+    <div class="spanel"><div class="lab">Étape 2</div><h3>Rapprocher la banque et la comptabilité</h3><p>J'importe les extraits dans PACTOL et je confronte les données bancaires réelles avec les écritures comptables. Le <b>lettrage</b> consiste à associer chaque opération bancaire à son écriture ou à son compte comptable.</p><p>Un rapprochement ne peut jamais être validé avec un écart non expliqué. Je complète ensuite le tableau Excel de rapprochement des comptes financiers, qui permet au valideur de comparer rapidement les deux systèmes.</p><div class="tools"><small>Outils</small><div class="chips"><span class="chip line">PACTOL</span><span class="chip line">Excel</span><span class="chip line">COPERNIC</span></div></div></div>
+    <div class="spanel"><div class="lab">Étape 3</div><h3>Saisir les dépenses et demander le financement</h3><p>J'enregistre l'ensemble des paiements du jour à partir du bordereau d'autorisation, que je croise avec le Cap Solde Financier pour vérifier la cohérence des montants. Je distingue les virements SEPA des virements hors SEPA, qui ne passent pas par les mêmes banques.</p><p>Je prépare ensuite le détail des dépenses et le tableau d'approvisionnement&nbsp;: ils servent à demander chaque jour les fonds nécessaires pour couvrir les dépenses de la caisse.</p><div class="tools"><small>Outils</small><div class="chips"><span class="chip line">ECLA</span><span class="chip line">Accès Quid</span><span class="chip line">PACTOL</span><span class="chip line">Excel</span></div></div></div>
+    <div class="spanel"><div class="lab">Étape 4</div><h3>Encaisser les créances</h3><p>J'affecte les sommes reçues aux bons comptes. Pour les franchises médicales, GERECRE encaisse automatiquement jusqu'à une cinquantaine de dossiers d'un coup. Pour les indus, l'encaissement est manuel, référence par référence&nbsp;: plus long, mais une erreur d'affectation serait difficile à corriger.</p><p>Une fois tout terminé, je préviens un valideur, qui contrôle et valide mon travail&nbsp;: c'est le principe de la <b>double validation</b>.</p><div class="tools"><small>Outils</small><div class="chips"><span class="chip line">GERECRE</span><span class="chip line">DETTE 36</span><span class="chip line">PEVIBA</span></div></div></div>
+   </div>
+  </div>
+
+  <h2 class="sec rv">En parallèle&nbsp;: les oppositions</h2>
+  <div class="grid2">
+   <div class="card block rv"><p>Une opposition permet à un créancier (une trésorerie, la CAF, un tribunal…) de récupérer une dette en prélevant directement les prestations que la CPAM verse à l'assuré, comme des indemnités journalières ou une pension d'invalidité.</p><p>J'analysais chaque dossier, puis je l'enregistrais dans ALLIOP avant validation. Le logiciel calcule ensuite la part des prestations qui peut légalement être retenue.</p></div>
+   <div class="card block rv" style="--d:.08s"><div class="lab">Pôle régional</div><p style="margin-top:10px">La CPAM de l'Indre traite les oppositions de tout le Centre-Val de Loire&nbsp;:</p><div class="regions"><span>18</span><span>28</span><span class="me">36</span><span>37</span><span>41</span><span>45</span></div><p class="muted" style="margin-top:12px;font-size:15px">Délai légal de traitement&nbsp;: 15 jours après réception.</p></div>
+  </div>
+
+  <h2 class="sec rv">Rapidité ou fiabilité&nbsp;? Les deux.</h2>
+  <div class="balance">
+   <div class="card side rv"><div class="lab">Rapidité</div><h3 style="margin-top:8px">Aller vite</h3><p class="muted" style="margin-top:8px">Délais quotidiens non négociables, volumes importants.</p></div>
+   <div class="mid rv" style="--d:.08s"><span class="chip"><i></i>Répartition du travail</span><span class="chip"><i></i>Automatisation</span><span class="chip dark"><i></i>Double validation</span></div>
+   <div class="card side rv" style="--d:.16s"><div class="lab">Fiabilité</div><h3 style="margin-top:8px">Ne pas se tromper</h3><p class="muted" style="margin-top:8px">Fonds publics, contrôles à chaque étape.</p></div>
+  </div>
+  <p class="rv" style="margin-top:18px;color:var(--ink2);max-width:860px">Ma conclusion de stage&nbsp;: le service ne choisit pas entre les deux. Il gère cette tension en combinant une bonne répartition du travail, des outils qui automatisent les tâches répétitives et des contrôles intégrés, comme la double validation.</p>
+
+  <h2 class="sec rv">Résultats et réflexivité</h2>
+  <div class="refl">
+   <div class="card ok rv"><h3>Ce qui a été réussi</h3><ul><li>Au bout d'une semaine, mon travail quotidien ne demandait plus de supervision permanente.</li><li>Mes erreurs de départ ont diminué jusqu'à disparaître.</li><li>En fin de stage, je traitais seul des dossiers d'opposition variés.</li><li>J'ai été retenu pour l'alternance dans le même service.</li></ul></div>
+   <div class="card up rv" style="--d:.08s"><h3>Mes axes de progrès</h3><ul><li>La vitesse&nbsp;: un agent expérimenté reste plus rapide sur certaines tâches.</li><li>Les situations atypiques (virement non identifiable, dossier complexe) me demandaient encore de l'aide.</li><li>Une piste pour le service&nbsp;: automatiser davantage certains fichiers Excel remplis chaque jour.</li></ul></div>
+   <div class="card lrn rv" style="--d:.16s"><h3>Ce que j'en retiens</h3><ul><li>Mieux vaut poser une question qu'avancer avec un doute.</li><li>Un travail bien documenté fait gagner du temps à toute l'équipe.</li><li>J'aime comprendre la logique d'ensemble, et c'est ce que je veux retrouver dans le contrôle de gestion.</li></ul></div>
+  </div>
+  <h2 class="sec rv">Ce que j'ai appris</h2>
+  <div class="learn rv">
+   <div><h4>Savoirs</h4><ul><li>Gestion de trésorerie à court terme</li><li>Rapprochement bancaire et lettrage</li><li>Cadre juridique des oppositions</li></ul></div>
+   <div><h4>Savoir-faire</h4><ul><li>Maîtrise des logiciels de l'Assurance Maladie</li><li>Tableaux de rapprochement sur Excel</li><li>Repérer rapidement une anomalie dans des chiffres</li></ul></div>
+   <div><h4>Savoir-être</h4><ul><li>Rigueur sous contrainte de temps</li><li>Communication claire sur mon avancement</li><li>Adaptation au rythme d'une équipe</li></ul></div>
+  </div>
+
+  <h2 class="sec rv">Mes autres expériences</h2>
+  <div class="grid3">
+   <div class="card block rv"><div class="lab">Depuis juillet 2026</div><h3 style="margin:8px 0 8px">Alternance à la CPAM</h3><p class="muted">Je poursuis la trésorerie, les encaissements et les oppositions pour ma 3<sup>e</sup> année, avec plus d'autonomie.</p></div>
+   <div class="card block rv" style="--d:.08s"><div class="lab">2025 · BUT 1</div><h3 style="margin:8px 0 8px">La Banque Postale</h3><p class="muted">Stage à Orléans&nbsp;: participation à la gestion d'une entreprise et optimisation de la gestion des stocks.</p></div>
+   <div class="card block rv" style="--d:.16s"><div class="lab">Depuis 2025</div><h3 style="margin:8px 0 8px">Missions d'intérim</h3><p class="muted">Livreur chez Darty, aéroport, inventaires, contrôle qualité&nbsp;: autant d'environnements pour apprendre à s'adapter.</p></div>
+  </div>
+
+  <a class="next rv" href="#points-forts"><div><small>Page suivante</small><span>Mes points forts</span></div><span class="arr"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+ </div>
+</section>
+
+<!-- ================= POINTS FORTS ================= -->
+<section class="page" id="p-points-forts" data-route="points-forts">
+ <div class="wrap">
+  <div class="phead">
+   <div class="lab rv">Mes points forts</div>
+   <h1 class="disp rv" style="--d:.06s">Trois compétences, trois savoir-être</h1>
+   <p class="rv" style="--d:.12s">Les compétences sont tirées du référentiel du BUT GEA, et chacune s'appuie sur une situation réelle. <b>Cliquez sur une bulle</b> pour voir le détail.</p>
+  </div>
+  <div class="mapwrap rv" id="map">
+   <svg class="lines" id="maplines"></svg>
+   <div class="node center" style="left:50%;top:50%">Mathys</div>
+   <button class="node k" data-n="0" style="left:50%;top:9%"><small>AC 35.04</small>Gérer la trésorerie à court terme</button>
+   <button class="node k" data-n="1" style="left:85%;top:30%"><small>AC 34.04</small>Sécuriser l'information comptable</button>
+   <button class="node k" data-n="2" style="left:85%;top:70%"><small>AC 32.02</small>Exploiter les données pour décider</button>
+   <button class="node s" data-n="3" style="left:50%;top:91%"><small>SAVOIR-ÊTRE</small>Rigueur</button>
+   <button class="node s" data-n="4" style="left:15%;top:70%"><small>SAVOIR-ÊTRE</small>Curiosité</button>
+   <button class="node s" data-n="5" style="left:15%;top:30%"><small>SAVOIR-ÊTRE</small>Adaptabilité</button>
+  </div>
+  <div class="card detail" id="detail"></div>
+
+  <a class="next rv" href="#ouverture"><div><small>Page suivante</small><span>Ouverture et autres cultures</span></div><span class="arr"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+ </div>
+</section>
+
+<!-- ================= OUVERTURE ================= -->
+<section class="page" id="p-ouverture" data-route="ouverture">
+ <div class="wrap">
+  <div class="phead">
+   <div class="lab rv">Bonus · Diversité, inclusion, autres cultures</div>
+   <h1 class="disp rv" style="--d:.06s">S'ouvrir aux autres</h1>
+   <p class="rv" style="--d:.12s">Vivre dans une autre langue, travailler pour un service public ouvert à tous, côtoyer des équipes très différentes&nbsp;: plusieurs de mes expériences m'ont appris à m'adapter aux autres et à respecter les différences.</p>
+  </div>
+  <div class="grid2 open">
+   <div class="card rv"><div class="lab">Vivre dans une autre culture</div><h3 style="margin:10px 0 10px">Une famille d'accueil en Irlande</h3><p class="muted">J'ai fait un séjour en famille d'accueil en Irlande. Partager le quotidien d'une famille, ses habitudes et sa langue m'a appris à sortir de mon cadre et à m'adapter sans repères.</p>
+    <div class="hello-words" style="margin-top:18px"><span>Bonjour</span><span>Hello</span><span>Dia dhuit</span><span>Hola</span><span>Servus</span><span>Γεια σας</span><span>Merhaba</span><span>Selamat pagi</span><span>Xin chào</span></div></div>
+   <div class="card rv langs" style="--d:.08s"><div class="lab">Langues</div><h3 style="margin:10px 0 6px">Communiquer au-delà du français</h3>
+    <div class="l"><div><span>Français</span><span class="muted">Langue maternelle</span></div><div class="bar"><i data-w="100"></i></div></div>
+    <div class="l"><div><span>Anglais</span><span class="muted">B2 · spécialité LLCE au lycée</span></div><div class="bar"><i data-w="72"></i></div></div>
+    <div class="l"><div><span>Espagnol</span><span class="muted">A2</span></div><div class="bar"><i data-w="36"></i></div></div></div>
+   <div class="card rv"><div class="lab">Un service public pour tous</div><h3 style="margin:10px 0 10px">Travailler pour 200 000 assurés</h3><p class="muted">À la CPAM, je contribue à une mission d'intérêt général&nbsp;: garantir l'accès aux soins de toute la population du département, quels que soient ses revenus. Je traite par exemple des paiements liés à la complémentaire santé solidaire, destinée aux personnes aux revenus modestes.</p><div class="big" style="margin-top:16px">≈ 200 000</div><p class="muted" style="font-weight:600">assurés dans l'Indre</p></div>
+   <div class="card rv" style="--d:.08s"><div class="lab">Des équipes variées</div><h3 style="margin:10px 0 10px">S'intégrer partout</h3><p class="muted">Entre l'intérim (livraison, aéroport, inventaires, contrôle qualité), les stages, l'alternance et les travaux de groupe à l'IUT, j'ai travaillé avec des personnes d'âges, de métiers et de parcours très différents. À chaque fois, il faut comprendre le fonctionnement du groupe et trouver sa place.</p><div class="chips" style="margin-top:16px"><span class="chip"><i></i>Intérim</span><span class="chip"><i></i>Open space</span><span class="chip"><i></i>Travail en groupe</span><span class="chip"><i></i>Écoute</span></div></div>
+  </div>
+
+  <a class="next rv" href="#accueil"><div><small>Merci de votre visite</small><span>Retour à l'accueil</span></div><span class="arr"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span></a>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><div class="lab" style="color:var(--mint)">Contact</div><h3 style="margin:10px 0 10px">Un master en contrôle de gestion, en alternance, pour septembre 2027.</h3><p>Je suis mobile partout en France. N'hésitez pas à me contacter.</p></div>
+  <div class="fl"><a href="mailto:courtaulymathys@gmail.com">courtaulymathys@gmail.com</a><a href="https://www.linkedin.com/search/results/people/?keywords=Mathys%20Courtauly" target="_blank" rel="noopener">LinkedIn · Mathys Courtauly</a><a href="assets/cv/CV_Mathys_Courtauly.pdf" download>Télécharger mon CV (PDF)</a><a href="#" data-video>Voir mon CV vidéo</a></div>
+  <div class="copy">© 2026 Mathys Courtauly · Portfolio de valorisation · BUT GEA, IUT de l'Indre – Université d'Orléans</div>
+ </div>
+</footer>
+
+<dialog id="vdlg"><button class="x" aria-label="Fermer">✕</button><video id="vid" controls preload="none" poster="assets/video/poster.jpg"><source src="assets/video/cv-video.mp4" type="video/mp4"></video></dialog>
+
+<script>
+(function(){
+ const routes=['accueil','decouvrez-moi','passion','iut','entreprise','points-forts','ouverture'];
+ const pages={};document.querySelectorAll('.page').forEach(p=>pages[p.dataset.route]=p);
+ const links=[...document.querySelectorAll('nav.main a')];
+ const nav=document.getElementById('nav');
+ let io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);onReveal(e.target)}}),{threshold:.12});
+ function show(){
+  let h=(location.hash||'#accueil').slice(1);
+  if(h==='contact'){h='accueil';}
+  if(!pages[h]) h='accueil';
+  for(const k in pages){pages[k].classList.toggle('show',k===h)}
+  links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h));
+  document.getElementById('progress').style.width=((routes.indexOf(h)+1)/routes.length*100)+'%';
+  nav.classList.remove('open');
+  const pg=pages[h];
+  pg.querySelectorAll('.rv:not(.in)').forEach(el=>io.observe(el));
+  if(location.hash==='#contact'){setTimeout(()=>document.getElementById('contact').scrollIntoView({behavior:'smooth'}),80)}
+  else window.scrollTo({top:0,behavior:'instant'});
+  if(h==='accueil')runSheet();
+  if(h==='points-forts')setTimeout(drawLines,60);
+  document.title=(h==='accueil'?'Mathys Courtauly — Portfolio · BUT GEA':(links.find(a=>a.getAttribute('href')==='#'+h)?.textContent+' — Mathys Courtauly'));
+ }
+ window.addEventListener('hashchange',show);
+ document.getElementById('burger').onclick=()=>nav.classList.toggle('open');
+
+ function onReveal(el){
+  el.querySelectorAll?.('[data-count]').forEach(countUp);
+  if(el.matches('[data-count]'))countUp(el);
+  if(el.classList.contains('dest')){const i=el.querySelector('.bar i');i.style.width=Math.max(6,Math.sqrt(+el.dataset.km/10510)*100)+'%'}
+  el.querySelectorAll?.('.langs .bar i').forEach(i=>i.style.width=i.dataset.w+'%');
+ }
+ function countUp(b){
+  const t=+b.dataset.count;if(b._done)return;b._done=1;
+  const start=t>100?t-40:0,dur=1300,t0=performance.now();
+  (function f(now){const p=Math.min(1,(now-t0)/dur),e=1-Math.pow(1-p,3);b.textContent=Math.round(start+(t-start)*e);if(p<1)requestAnimationFrame(f)})(t0);
+ }
+ // tableur animé
+ let sheetTimer;
+ function runSheet(){
+  clearTimeout(sheetTimer);
+  const rows=[...document.querySelectorAll('[data-r]')],chip=document.getElementById('validchip');
+  rows.forEach(r=>{r.className='row';r.querySelector('.st span:last-child').textContent='—'});chip.style.opacity=.25;
+  let i=0;
+  (function step(){
+   if(i>0){const r=rows[i-1];r.className='row done';r.querySelector('.st span:last-child').textContent='Fait'}
+   if(i<rows.length){const r=rows[i];r.className='row act';r.querySelector('.st span:last-child').textContent='En cours';i++;sheetTimer=setTimeout(step,1100)}
+   else{chip.style.opacity=1;sheetTimer=setTimeout(runSheet,4200)}
+  })();
+ }
+ // chapitres
+ const cb=[...document.querySelectorAll('#chapters button')],cc=[...document.querySelectorAll('.chap')];let ci=0;
+ function chap(n){ci=(n+cc.length)%cc.length;cb.forEach((b,i)=>b.classList.toggle('on',i===ci));cc.forEach((c,i)=>c.classList.toggle('on',i===ci))}
+ cb.forEach((b,i)=>b.onclick=()=>chap(i));
+ document.getElementById('cprev').onclick=()=>chap(ci-1);document.getElementById('cnext').onclick=()=>chap(ci+1);
+ // cartes voyage
+ document.querySelectorAll('.dest').forEach(d=>d.onclick=()=>d.classList.toggle('flip'));
+ // onglets
+ document.querySelectorAll('[data-tabs]').forEach(t=>{const k=t.dataset.tabs,bs=[...t.children],ps=[...document.querySelectorAll('[data-tp="'+k+'"]')];bs.forEach((b,i)=>b.onclick=()=>{bs.forEach((x,j)=>x.classList.toggle('on',i===j));ps.forEach((x,j)=>x.classList.toggle('on',i===j));if(i===2)drawChart()})});
+ // stepper
+ const sb=[...document.querySelectorAll('#steps button')],sp=[...document.querySelectorAll('.spanel')];
+ sb.forEach((b,i)=>b.onclick=()=>{sb.forEach((x,j)=>x.classList.toggle('on',i===j));sp.forEach((x,j)=>x.classList.toggle('on',i===j))});
+ // graphique budget des ventes
+ const M=['Janv.','Févr.','Mars','Avr.','Mai','Juin','Juil.','Août','Sept.','Oct.','Nov.','Déc.'],A=[46,49,51,54,61,63,65,68,61,55,53,47],B=[58,56,53,57,62,65,68,70,73,68,63,60];
+ let drawn=false;
+ function drawChart(){
+  if(drawn)return;drawn=true;
+  const el=document.getElementById('chart'),W=900,H=300,pl=40,pb=30,pt=10,max=150,bw=(W-pl)/12;
+  let s='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="Budget des ventes mensuel">';
+  for(let v=0;v<=150;v+=50){const y=H-pb-(v/max)*(H-pb-pt);s+='<line x1="'+pl+'" x2="'+W+'" y1="'+y+'" y2="'+y+'" stroke="rgba(20,32,43,.1)"/><text x="'+(pl-8)+'" y="'+(y+4)+'" text-anchor="end" font-size="12" fill="#5E6A75">'+v+'</text>'}
+  M.forEach((m,i)=>{const x=pl+i*bw+bw*.18,w=bw*.64,ha=(A[i]/max)*(H-pb-pt),hb=(B[i]/max)*(H-pb-pt),y0=H-pb;
+   s+='<g class="bg" data-i="'+i+'" style="cursor:pointer"><rect x="'+x+'" y="'+(y0-ha)+'" width="'+w+'" height="'+ha+'" fill="#1F7A5C" rx="3"><animate attributeName="height" from="0" to="'+ha+'" dur=".8s" begin="'+(i*.05)+'s" fill="freeze"/><animate attributeName="y" from="'+y0+'" to="'+(y0-ha)+'" dur=".8s" begin="'+(i*.05)+'s" fill="freeze"/></rect>';
+   s+='<rect x="'+x+'" y="'+(y0-ha-hb)+'" width="'+w+'" height="'+hb+'" fill="#9FD0BB" rx="3" opacity="0"><animate attributeName="opacity" from="0" to="1" dur=".4s" begin="'+(.5+i*.05)+'s" fill="freeze"/></rect>';
+   s+='<text x="'+(x+w/2)+'" y="'+(H-8)+'" text-anchor="middle" font-size="12" fill="#5E6A75">'+m+'</text><rect x="'+(pl+i*bw)+'" y="0" width="'+bw+'" height="'+H+'" fill="transparent"/></g>'});
+  s+='</svg><div class="tip"></div>';el.innerHTML=s;
+  const tip=el.querySelector('.tip');
+  el.querySelectorAll('.bg').forEach(g=>{g.onmouseenter=g.ontouchstart=()=>{const i=+g.dataset.i,r=g.getBBox(),sv=el.querySelector('svg'),k=sv.clientWidth/W;tip.innerHTML=M[i]+' · A : '+A[i]+' k€ · B : '+B[i]+' k€ · <b>'+(A[i]+B[i])+' k€</b>';tip.style.left=((pl+i*bw+bw/2)*k)+'px';tip.style.top=((H-pb-((A[i]+B[i])/max)*(H-pb-pt))*k)+'px';tip.style.opacity=1};g.onmouseleave=()=>tip.style.opacity=0})
+ }
+ // carte des points forts
+ const D=[
+  {t:'Gérer la trésorerie à court terme',c:'Compétence · AC 35.04 — Réaliser la gestion de la trésorerie sur le court terme',p:['Chaque matin à la CPAM, je prépare la trésorerie de la caisse&nbsp;: identification des flux, rapprochement bancaire, saisie des dépenses du jour et préparation de la demande de financement, le tout validé avant 13 h 30.','<b>Trace&nbsp;:</b> mon stage de BUT 2 et mon alternance au service comptabilité.']},
+  {t:'Sécuriser l\'information comptable',c:'Compétence · AC 34.04 — Sécuriser l\'information comptable, fiscale et sociale produite',p:['Un rapprochement bancaire ne se valide jamais avec un écart inexpliqué. Je lettre les opérations, je documente chaque identification et je remplis le tableau de rapprochement qui permet au valideur de contrôler mon travail.','<b>Trace&nbsp;:</b> le rapprochement bancaire et la double validation à la CPAM.']},
+  {t:'Exploiter les données pour décider',c:'Compétence · AC 32.02 — Exploiter les données pour accompagner la prise de décision',p:['Dans la SAÉ contrôle de gestion, nous avons recalculé les coûts avec la méthode ABC pour conseiller la direction&nbsp;: refuser une commande exceptionnelle qui aurait fait perdre environ 13&nbsp;€ par ensemble vendu.','<b>Trace&nbsp;:</b> SAÉ contrôle de gestion du semestre 4.']},
+  {t:'Rigueur',c:'Savoir-être',p:['Sur des fonds publics, une erreur a des conséquences réelles pour les assurés. J\'ai pris l\'habitude de vérifier mon travail avant chaque transmission, sans sacrifier la rigueur à la vitesse.']},
+  {t:'Curiosité',c:'Savoir-être',p:['J\'ai besoin de comprendre pourquoi chaque étape existe et ce qu\'elle garantit. Cette curiosité, je la retrouve aussi dans ma passion pour la géographie, l\'histoire et les voyages.']},
+  {t:'Adaptabilité',c:'Savoir-être',p:['Intérim dans des secteurs très différents, nouveaux logiciels métiers à maîtriser en quelques semaines, séjour en famille d\'accueil à l\'étranger&nbsp;: je m\'adapte vite à un nouvel environnement.']}
+ ];
+ const nodes=[...document.querySelectorAll('.node[data-n]')],det=document.getElementById('detail');
+ function pick(i){nodes.forEach(n=>n.classList.toggle('on',+n.dataset.n===i));const d=D[i];det.innerHTML='<div class="lab">'+d.c+'</div><h3>'+d.t+'</h3>'+d.p.map(x=>'<p>'+x+'</p>').join('');det.animate([{opacity:0,transform:'translateY(8px)'},{opacity:1,transform:'none'}],{duration:350,easing:'ease-out'})}
+ nodes.forEach(n=>n.onclick=()=>pick(+n.dataset.n));pick(0);
+ function drawLines(){const m=document.getElementById('map'),svg=document.getElementById('maplines');if(getComputedStyle(svg).display==='none')return;const r=m.getBoundingClientRect(),c=m.querySelector('.center').getBoundingClientRect(),cx=c.left+c.width/2-r.left,cy=c.top+c.height/2-r.top;let s='';nodes.forEach(n=>{const b=n.getBoundingClientRect(),x=b.left+b.width/2-r.left,y=b.top+b.height/2-r.top;s+='<line x1="'+cx+'" y1="'+cy+'" x2="'+x+'" y2="'+y+'" stroke="'+(n.classList.contains('k')?'#1F7A5C':'#14202B')+'" stroke-width="2" stroke-dasharray="6 7" opacity=".35"/>'});svg.innerHTML=s}
+ window.addEventListener('resize',drawLines);
+ // vidéo
+ const dlg=document.getElementById('vdlg'),vid=document.getElementById('vid');
+ document.querySelectorAll('[data-video]').forEach(b=>b.addEventListener('click',e=>{e.preventDefault();dlg.showModal();vid.play().catch(()=>{})}));
+ dlg.querySelector('.x').onclick=()=>dlg.close();
+ dlg.addEventListener('close',()=>vid.pause());
+ dlg.addEventListener('click',e=>{if(e.target===dlg)dlg.close()});
+ show();
+})();
+</script>
+<noscript><style>.page{display:block}.rv{opacity:1;transform:none}</style></noscript>
+</body>
+</html>
